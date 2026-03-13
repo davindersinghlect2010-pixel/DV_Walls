@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+body,html{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+
+*{
+    user-select: none;
+}
